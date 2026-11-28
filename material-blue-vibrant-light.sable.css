@@ -304,6 +304,14 @@ body.remote-theme .read-marker::before {
   border-top-color: var(--primary-main);
 }
 
+/* Thicken the unread outline without changing its layout dimensions. */
+body.remote-theme p.unread > span {
+  background: #fff;
+  border-color: var(--primary-main-line);
+  box-shadow: inset 0 0 0 var(--border-width-300) var(--primary-main-line);
+  color: var(--primary-main-line);
+}
+
 :root body.remote-theme .read-marker:is(.read-marker) span,
 :root body.remote-theme .message .emote {
   color: var(--primary-main);
