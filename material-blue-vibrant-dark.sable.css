@@ -10,9 +10,9 @@ fullThemeUrl: https://git.sable.moe/SableClient/themes/raw/branch/main/themes/ma
 */
 
 /* Material 3 vibrant scheme seeded by Material 2's Blue A700 swatch (#2962ff).
-   Blue 300 Tonal Spot neutrals keep surfaces cool; selected navigation uses
-   its blue-grey secondary roles. State layers are 8% and 12%. Success and
-   warning are harmonized custom Material tonal palettes. */
+   Blue 300 Tonal Spot roles cool surfaces, secondary controls and soft
+   primary tones while preserving cobalt primary containers.
+   Success and warning are harmonized custom Material tonal palettes. */
 body.remote-theme {
   color-scheme: dark;
 
@@ -31,26 +31,26 @@ body.remote-theme {
   --surface-var-container-active: #42474b;
   --surface-var-container-line: #8c9198;
   --surface-var-on-container: #c2c7ce;
-  --primary-main: #b6c4ff;
-  --primary-main-hover: #a7b7f5;
-  --primary-main-active: #a0b1f0;
-  --primary-main-line: #90a7ff;
-  --primary-on-main: #002780;
+  --primary-main: #99ccfa;
+  --primary-main-hover: #8dc0ed;
+  --primary-main-active: #87bae6;
+  --primary-main-line: #7eb0dd;
+  --primary-on-main: #003352;
   --primary-container: #003ab3;
   --primary-container-hover: #1247b9;
   --primary-container-active: #1a4ebc;
   --primary-container-line: #4971d1;
-  --primary-on-container: #dce1ff;
-  --sec-main: #c2c5dd;
-  --sec-main-hover: #b2b5cb;
-  --sec-main-active: #abadc2;
-  --sec-main-line: #90909a;
-  --sec-on-main: #2b3042;
-  --sec-container: #424659;
-  --sec-container-hover: #515566;
-  --sec-container-active: #595c6d;
-  --sec-container-line: #45464f;
-  --sec-on-container: #dee1f9;
+  --primary-on-container: #cde5ff;
+  --sec-main: #b8c8da;
+  --sec-main-hover: #acbcce;
+  --sec-main-active: #a6b6c8;
+  --sec-main-line: #9dadbe;
+  --sec-on-main: #233240;
+  --sec-container: #394857;
+  --sec-container-hover: #455464;
+  --sec-container-active: #4c5b6a;
+  --sec-container-line: #6c7b8b;
+  --sec-on-container: #d4e4f6;
   --success-main: #52df9a;
   --success-main-hover: #4bd290;
   --success-main-active: #48cb8b;

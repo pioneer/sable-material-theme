@@ -10,8 +10,8 @@ fullThemeUrl: https://git.sable.moe/SableClient/themes/raw/branch/main/themes/ma
 */
 
 /* Material 3 vibrant scheme seeded by Material 2's Blue A700 swatch (#2962ff).
-   Blue 300 Tonal Spot neutrals keep surfaces cool and near-white; selected
-   navigation uses its blue-grey secondary roles. State layers are 8% and 12%.
+   Blue 300 Tonal Spot roles cool surfaces, secondary controls and soft
+   primary containers while preserving vivid cobalt primary accents.
    Success and warning are harmonized custom Material tonal palettes. */
 body.remote-theme {
   color-scheme: light;
@@ -36,21 +36,21 @@ body.remote-theme {
   --primary-main-active: #1f63eb;
   --primary-main-line: #003ab3;
   --primary-on-main: #ffffff;
-  --primary-container: #dce1ff;
-  --primary-container-hover: #cad4f9;
-  --primary-container-active: #c2cdf6;
-  --primary-container-line: #84a6f6;
-  --primary-on-container: #003ab3;
-  --sec-main: #595d72;
-  --sec-main-hover: #666a7d;
-  --sec-main-active: #6d7083;
-  --sec-main-line: #767680;
+  --primary-container: #cde5ff;
+  --primary-container-hover: #bdd9f4;
+  --primary-container-active: #b5d2ee;
+  --primary-container-line: #8db1d1;
+  --primary-on-container: #094a72;
+  --sec-main: #51606f;
+  --sec-main-hover: #5f6d7b;
+  --sec-main-active: #667380;
+  --sec-main-line: #394857;
   --sec-on-main: #ffffff;
-  --sec-container: #dee1f9;
-  --sec-container-hover: #cccfe5;
-  --sec-container-active: #c3c6db;
-  --sec-container-line: #c6c5d0;
-  --sec-on-container: #424659;
+  --sec-container: #d4e4f6;
+  --sec-container-hover: #c8d8e9;
+  --sec-container-active: #c1d1e3;
+  --sec-container-line: #a0afc0;
+  --sec-on-container: #394857;
   --success-main: #006d43;
   --success-main-hover: #147952;
   --success-main-active: #1f7f5a;
