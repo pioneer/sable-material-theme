@@ -361,6 +361,10 @@ body.remote-theme .message.layout-bubble.own .content-bubble .formatted-body {
   background: none;
 }
 
+body.remote-theme .message.layout-bubble.own .content-bubble > .redacted {
+  color: var(--m3-outgoing-on-container);
+}
+
 body.remote-theme .message.layout-bubble.own .formatted-body blockquote {
   border-inline-start-color: var(--m3-outgoing-on-container);
 }
