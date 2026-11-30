@@ -318,6 +318,19 @@ body.remote-theme .toast-info {
   color: var(--primary-on-container);
 }
 
+body.remote-theme .toast-info .btn-ghost:not(:disabled, [aria-disabled='true']) {
+  --button-container-active: rgb(255 255 255 / 16%);
+  --button-container-hover: rgb(255 255 255 / 12%);
+  --button-on-container: var(--primary-on-container);
+  --focus-ring: currentcolor;
+}
+
+body.remote-theme .toast-info .btn-ghost:not(.icon-button, :disabled, [aria-disabled='true']) {
+  --button-on-container: #fff;
+
+  font-weight: var(--font-weight-bold);
+}
+
 body.remote-theme .read-marker::before {
   border-top-color: var(--primary-main);
 }
@@ -344,6 +357,24 @@ body.remote-theme .message.mention-loud {
 :where(body.remote-theme .message.mention-loud) > * {
   --warn-container: var(--m3-mention-warn-container);
   --warn-container-line: var(--m3-mention-warn-container-line);
+}
+
+body.remote-theme .message .formatted-body a[data-matrix-link='user'] {
+  background: var(--primary-container);
+  border-color: var(--primary-main-line);
+  color: var(--primary-on-container);
+}
+
+body.remote-theme .message .formatted-body a[data-matrix-link='user']:hover {
+  text-decoration: underline;
+}
+
+body.remote-theme .message.layout-bubble.own .formatted-body a[data-matrix-link='user'] {
+  --focus-ring: var(--m3-outgoing-on-container);
+
+  background: var(--m3-outgoing-on-container);
+  border-color: var(--m3-outgoing-container);
+  color: var(--m3-outgoing-container);
 }
 
 /* ---------------------------------------------------------------------------
