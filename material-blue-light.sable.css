@@ -276,6 +276,24 @@ body.remote-theme .nav-tab-bottom:is([aria-current='page'], [data-current='true'
   color: var(--sec-on-container);
 }
 
+/* Update alerts are informational; keep priority colours when the list is open. */
+body.remote-theme .alert-tool.priority-update {
+  --alert-main-color: var(--primary-main);
+}
+
+body.remote-theme .alert-tool[data-current='true'],
+body.remote-theme .alert-tool[data-current='true']:hover {
+  color: var(--alert-main-color);
+}
+
+body.remote-theme .alert-tool.mobile-tool.priority-update {
+  background-color: var(--primary-container);
+}
+
+body.remote-theme .alert-tool.priority-update .unread-badge {
+  color: var(--primary-on-main);
+}
+
 /* Use blue for informational UI; green remains reserved for success states. */
 :root body.remote-theme .invites .count {
   background: var(--primary-main);
