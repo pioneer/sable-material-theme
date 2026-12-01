@@ -96,6 +96,17 @@ body.remote-theme {
   --m3-outgoing-container: var(--primary-container);
   --m3-outgoing-on-container: var(--primary-on-container);
   --m3-text-selection-default: #004ee8;
+  --m3-incoming-container: var(--surface-var-container);
+  --m3-message-hover: #192537;
+  --m3-code-container: #24282d;
+  --m3-code-container-line: #42474e;
+  --m3-code-head: #142e5f;
+  --m3-code-head-hover: #1d3a72;
+  --m3-code-head-active: #234282;
+  --m3-code-head-label: var(--primary-main);
+  --m3-thread-container: #16294b;
+  --m3-thread-container-hover: #1d3359;
+  --m3-thread-container-line: #2c4a85;
 }
 
 /* ---------------------------------------------------------------------------
@@ -468,4 +479,52 @@ body.remote-theme
   .formatted-body
   [data-mx-spoiler][aria-pressed='false']:not([data-image-spoiler]) {
   color: var(--surface-on-container);
+}
+
+/* Timeline surfaces: incoming bubbles, a cobalt-tinted row hover, code blocks
+   with a tinted header, and cobalt thread cards. */
+body.remote-theme .message.layout-bubble:not(.own) :is(.content-bubble, .formatted-body) {
+  background: var(--m3-incoming-container);
+}
+
+body.remote-theme .message.layout-bubble:not(.own) .content-bubble .formatted-body {
+  background: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.remote-theme .message:is(:hover, .menu-open) {
+    background-color: var(--m3-message-hover);
+  }
+}
+
+body.remote-theme .formatted-body .code-block {
+  background: var(--m3-code-container);
+  border-color: var(--m3-code-container-line);
+}
+
+body.remote-theme .code-block .code-head {
+  --ghost-hover: var(--m3-code-head-hover);
+  --ghost-active: var(--m3-code-head-active);
+
+  background: var(--m3-code-head);
+  border-bottom-color: var(--m3-code-container-line);
+}
+
+body.remote-theme .code-block .code-language {
+  color: var(--m3-code-head-label);
+}
+
+body.remote-theme .thread-summary {
+  --stack-ring: var(--m3-thread-container);
+
+  background: var(--m3-thread-container);
+  border-color: var(--m3-thread-container-line);
+}
+
+@media (any-hover: hover) and (any-pointer: fine) {
+  body.remote-theme .thread-summary:hover {
+    --stack-ring: var(--m3-thread-container-hover);
+
+    background: var(--m3-thread-container-hover);
+  }
 }
