@@ -95,6 +95,7 @@ body.remote-theme {
   --m3-mention-warn-container-line: var(--warn-container-line);
   --m3-outgoing-container: var(--primary-main);
   --m3-outgoing-on-container: var(--primary-on-main);
+  --m3-text-selection-default: var(--primary-main);
 }
 
 /* ---------------------------------------------------------------------------
@@ -122,8 +123,8 @@ body.remote-theme {
 }
 
 body.remote-theme ::selection {
-  background: var(--primary-container);
-  color: var(--primary-on-container);
+  background: var(--m3-text-selection, var(--m3-text-selection-default));
+  color: #fff;
 }
 
 /* ---------------------------------------------------------------------------
@@ -358,6 +359,8 @@ body.remote-theme .message.mention-loud {
 }
 
 body.remote-theme .message .formatted-body a[data-matrix-link='user'] {
+  --m3-text-selection: var(--primary-main-line);
+
   background: var(--primary-main);
   border-color: var(--primary-main-line);
   color: var(--primary-on-main);
@@ -369,6 +372,7 @@ body.remote-theme .message .formatted-body a[data-matrix-link='user']:hover {
 
 body.remote-theme .message.layout-bubble.own .formatted-body a[data-matrix-link='user'] {
   --focus-ring: var(--m3-outgoing-on-container);
+  --m3-text-selection: var(--m3-text-selection-default);
 
   background: var(--m3-outgoing-on-container);
   border-color: var(--m3-outgoing-container);
@@ -398,6 +402,7 @@ body.remote-theme .composer:not(:has([contenteditable='true']:focus)) {
 
 /* Filled outgoing bubbles; preserve tonal containers elsewhere and readable links. */
 body.remote-theme .message.layout-bubble.own :is(.content-bubble, .formatted-body) {
+  --m3-text-selection: var(--primary-main-line);
   --tc-link: var(--m3-outgoing-on-container);
 
   background: var(--m3-outgoing-container);
