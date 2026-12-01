@@ -154,6 +154,23 @@ body.remote-theme .btn-danger {
   --button-on-container: var(--crit-on-main);
 }
 
+/* Join / Ask to join actions (lobby, directory, room preview) are filled cobalt
+   instead of the pale tonal default; other secondary buttons are unchanged. */
+body.remote-theme
+  :is(
+    .rooms .room-actions > .btn-secondary,
+    .btn-secondary.section-join,
+    .hero-actions > .btn-secondary.hero-action,
+    .join .action > .btn-secondary,
+    .join .action > .knock > .btn-secondary
+  ) {
+  --button-container: var(--primary-main);
+  --button-container-hover: var(--primary-main-hover);
+  --button-container-active: var(--primary-main-active);
+  --button-line: var(--primary-main-line);
+  --button-on-container: var(--primary-on-main);
+}
+
 /* ---------------------------------------------------------------------------
    Outlined text fields. External labels are kept; no floating labels.
    ------------------------------------------------------------------------ */
@@ -358,7 +375,7 @@ body.remote-theme .message.mention-loud {
   --warn-container-line: var(--m3-mention-warn-container-line);
 }
 
-body.remote-theme .message .formatted-body a[data-matrix-link='user'] {
+body.remote-theme .message .formatted-body a[data-matrix-link] {
   --m3-text-selection: var(--primary-main-line);
 
   background: var(--primary-main);
@@ -366,17 +383,33 @@ body.remote-theme .message .formatted-body a[data-matrix-link='user'] {
   color: var(--primary-on-main);
 }
 
-body.remote-theme .message .formatted-body a[data-matrix-link='user']:hover {
+body.remote-theme .message .formatted-body a[data-matrix-link]:hover {
   text-decoration: underline;
 }
 
-body.remote-theme .message.layout-bubble.own .formatted-body a[data-matrix-link='user'] {
+body.remote-theme .message.layout-bubble.own .formatted-body a[data-matrix-link] {
   --focus-ring: var(--m3-outgoing-on-container);
   --m3-text-selection: var(--m3-text-selection-default);
 
   background: var(--m3-outgoing-on-container);
   border-color: var(--m3-outgoing-container);
   color: var(--m3-outgoing-container);
+}
+
+/* Reactions you've added are filled cobalt; others and the add button stay neutral. */
+body.remote-theme .reactions .reaction[aria-pressed='true'] {
+  background: var(--primary-main);
+  border-color: var(--primary-main-line);
+  color: var(--primary-on-main);
+}
+
+body.remote-theme .reactions .reaction[aria-pressed='true']:hover:not(:disabled) {
+  background: var(--primary-main-hover);
+  color: var(--primary-on-main);
+}
+
+body.remote-theme .reactions .reaction[aria-pressed='true'] .reaction-image-failed {
+  color: inherit;
 }
 
 /* ---------------------------------------------------------------------------
