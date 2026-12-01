@@ -404,7 +404,10 @@ body.remote-theme .message.mention-loud {
   --warn-container-line: var(--m3-mention-warn-container-line);
 }
 
-body.remote-theme .message .formatted-body :is(a[data-matrix-link], a[data-settings-link]) {
+body.remote-theme
+  .message
+  .formatted-body
+  :is(a[data-matrix-link], a[data-settings-link], [data-mx-room-mention]) {
   --m3-text-selection: var(--primary-main-line);
 
   background: var(--primary-main);
@@ -419,7 +422,7 @@ body.remote-theme .message .formatted-body :is(a[data-matrix-link], a[data-setti
 body.remote-theme
   .message.layout-bubble.own
   .formatted-body
-  :is(a[data-matrix-link], a[data-settings-link]) {
+  :is(a[data-matrix-link], a[data-settings-link], [data-mx-room-mention]) {
   --focus-ring: var(--m3-outgoing-on-container);
   --m3-text-selection: var(--m3-text-selection-default);
 
