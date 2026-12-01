@@ -408,19 +408,34 @@ body.remote-theme .message.layout-bubble.own .formatted-body a[data-matrix-link]
   color: var(--m3-outgoing-container);
 }
 
-/* Reactions you've added are filled cobalt; others and the add button stay neutral. */
+/* Reactions are filled Blue A700 pills with white text and no outline. Your own
+   reactions add a darker fill and a light inner ring so they never rely on
+   shade alone; the add button stays neutral. Geometry is unchanged. */
+body.remote-theme .reactions .reaction {
+  background: #2962ff;
+  border-color: transparent;
+  color: #ffffff;
+}
+
 body.remote-theme .reactions .reaction[aria-pressed='true'] {
-  background: var(--primary-main);
-  border-color: var(--primary-main-line);
-  color: var(--primary-on-main);
+  background: #003ab3;
+  border-color: #a9c3ff;
+  box-shadow: inset 0 0 0 var(--border-width) #a9c3ff;
+  color: #ffffff;
 }
 
-body.remote-theme .reactions .reaction[aria-pressed='true']:hover:not(:disabled) {
-  background: var(--primary-main-hover);
-  color: var(--primary-on-main);
+@media (any-hover: hover) and (any-pointer: fine) {
+  body.remote-theme .reactions .reaction:hover:not(:disabled, [aria-pressed='true']) {
+    background: #004ee8;
+  }
+
+  body.remote-theme .reactions .reaction[aria-pressed='true']:hover:not(:disabled) {
+    background: #0a44c2;
+    color: #ffffff;
+  }
 }
 
-body.remote-theme .reactions .reaction[aria-pressed='true'] .reaction-image-failed {
+body.remote-theme .reactions .reaction .reaction-image-failed {
   color: inherit;
 }
 
