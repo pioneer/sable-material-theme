@@ -371,6 +371,23 @@ body.remote-theme p.unread > span {
   color: var(--primary-main-line);
 }
 
+/* Emphasize the jump action without turning the whole unread banner into a button. */
+body.remote-theme .unread-bar .jump-to-unread .unread-action {
+  background: var(--primary-main);
+  border: var(--border-width) solid var(--primary-main-line);
+  border-radius: var(--radius-pill);
+  color: var(--primary-on-main);
+  padding: var(--space-050) var(--space-200);
+}
+
+body.remote-theme .unread-bar .jump-to-unread:hover:not(:disabled) .unread-action {
+  background: var(--primary-main-hover);
+}
+
+body.remote-theme .unread-bar .jump-to-unread:active:not(:disabled) .unread-action {
+  background: var(--primary-main-active);
+}
+
 :root body.remote-theme .read-marker:is(.read-marker) span,
 :root body.remote-theme .message .emote {
   color: var(--primary-main);
