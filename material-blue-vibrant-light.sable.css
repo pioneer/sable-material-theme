@@ -515,6 +515,13 @@ body.remote-theme .composer {
   color: var(--surface-on-container);
 }
 
+body.remote-theme .composer :is(.composer-mention, [data-sable-room-ping]) {
+  --focus-ring: var(--primary-main-line);
+
+  background: var(--primary-main);
+  color: var(--primary-on-main);
+}
+
 body.remote-theme .composer:not(:has([contenteditable='true']:focus)) {
   border-color: transparent;
 }
