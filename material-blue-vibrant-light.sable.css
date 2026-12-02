@@ -308,6 +308,10 @@ body.remote-theme .avatar-button {
   border-radius: var(--radii-round);
 }
 
+body.remote-theme .profile-card:not(.tinted) .avatar-root.profile-card-avatar {
+  --avatar-identity-on-plate: #ffffff;
+}
+
 body.remote-theme .nav-tab {
   border-radius: var(--radius-pill);
 }
@@ -429,6 +433,31 @@ body.remote-theme
   background: var(--m3-outgoing-on-container);
   border-color: var(--m3-outgoing-container);
   color: var(--m3-outgoing-container);
+}
+
+/* Portalled overlays must not inherit an outgoing message's dark/cobalt ground. */
+body.remote-theme .tooltip {
+  background: #f1f4f9;
+  border-color: #c2c7ce;
+  color: #181c20;
+}
+
+body.remote-theme .tooltip .sender-identity-name.tinted {
+  color: var(--name-color-on-light, #181c20);
+}
+
+body.remote-theme .tooltip time {
+  color: #42474e;
+}
+
+/* A dark custom profile hero always needs a light name, never a dark user tint. */
+body.remote-theme .profile-card.tinted.tint-dark {
+  --profile-ink: #ffffff;
+  --profile-text-muted: #ffffff;
+}
+
+body.remote-theme .profile-card.tinted.tint-dark .profile-card-name {
+  color: #ffffff;
 }
 
 /* Reactions are filled Blue A700 pills with white text and no outline. Your own

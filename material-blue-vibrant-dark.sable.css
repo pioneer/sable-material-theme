@@ -432,6 +432,26 @@ body.remote-theme
   color: var(--m3-outgoing-container);
 }
 
+/* Dark-theme tooltips are inverse/light surfaces, so their contents must use
+   the light-ground sender and timestamp colours. */
+body.remote-theme .tooltip .sender-identity-name.tinted {
+  color: var(--name-color-on-light, #2d3135);
+}
+
+body.remote-theme .tooltip time {
+  color: #42474e;
+}
+
+/* A dark custom profile hero always needs a light name, never a dark user tint. */
+body.remote-theme .profile-card.tinted.tint-dark {
+  --profile-ink: #ffffff;
+  --profile-text-muted: #ffffff;
+}
+
+body.remote-theme .profile-card.tinted.tint-dark .profile-card-name {
+  color: #ffffff;
+}
+
 /* Reactions are filled Blue A700 pills with white text and no outline. Your own
    reactions add a darker fill and a light inner ring so they never rely on
    shade alone; the add button stays neutral. Geometry is unchanged. */
