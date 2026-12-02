@@ -230,6 +230,17 @@ body.remote-theme .slider .slider-thumb[data-active] {
   background: var(--primary-main-hover);
 }
 
+/* Compact segmented choices are selected controls, unlike the wider tonal
+   navigation containers, so they use the vibrant filled treatment. */
+body.remote-theme .switcher-thumb {
+  background: #2962ff;
+}
+
+body.remote-theme .switcher-option:has(input:checked:not(:disabled)) {
+  color: #ffffff;
+  opacity: 1;
+}
+
 /* Keep unread highlights blue; success and presence indicators stay green. */
 body.remote-theme .unread-badge-highlight {
   background: var(--primary-main);
